@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #f4f4f4; }
+.marcador { display: flex; justify-content: center; align-items: center; margin-top: 40px; }
+.equipo { margin: 0 40px; text-align: center; }
+.equipo img { width: 80px; height: 80px; object-fit: contain; display: block; margin: 0 auto 10px; }
+.puntos { font-size: 2.5em; font-weight: bold; color: #333; }

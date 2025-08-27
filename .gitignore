@@ -1,0 +1,12 @@
+# Archivos y carpetas a ignorar por Git
+img/escudos/
+*.sql
+*.log
+*.tmp
+includes/db.php
+README.md
+/node_modules/
+/vendor/
+.DS_Store
+Thumbs.db
+test_db.php
